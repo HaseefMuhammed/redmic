@@ -1,0 +1,21 @@
+{
+  "name": "Red Mic",
+  "short_name": "Red Mic",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#220000",
+  "theme_color": "#b70000",
+  "description": "Accessible communicator with bilingual keyboard for classrooms.",
+  "icons": [
+    {
+      "src": "rmsmall.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "rmlarge.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

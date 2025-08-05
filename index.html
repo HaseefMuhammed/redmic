@@ -5,7 +5,11 @@
   <title>Smart Classroom Communicator – Responsive Bootstrap 5</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <!-- Bootstrap 5 CSS CDN -->
+   <link rel="icon" href="Red Mic Logo.png" type="image/png" />
   <link href="bootstrap.css" rel="stylesheet" />
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#b70000">
+
 
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Malayalam&display=swap');
@@ -481,5 +485,43 @@
 
     createKeyboard();
   </script>
+
+  <script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js').then(
+      reg => console.log("Service Worker Registered!", reg),
+      err => console.error("Service Worker registration failed:", err)
+    );
+  });
+}
+</script>
+
+<!-- permit to install -->
+ <script>
+let deferredPrompt;
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  deferredPrompt = e;
+
+  // Show custom install button
+  const btn = document.createElement('button');
+  btn.textContent = "Install App";
+  btn.className = "bar-btn btn";
+  btn.style.position = "fixed";
+  btn.style.right = "24px";
+  btn.style.bottom = "24px";
+  btn.style.zIndex = "99";
+  document.body.appendChild(btn);
+
+  btn.addEventListener('click', async () => {
+    btn.style.display = 'none';
+    deferredPrompt.prompt();
+    await deferredPrompt.userChoice;
+    deferredPrompt = null;
+  });
+});
+</script>
+
 </body>
 </html>
