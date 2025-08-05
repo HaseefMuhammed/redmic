@@ -39,5 +39,5 @@ This project is licensed under the [MIT License](LICENSE).
 ## 👤 Developer
 
 **Haseef Muhammed**  
-📧 Contact: [Your email or GitHub]  
+📧 Contact: haseefmuhammedpc@gmail.com 
 🌐 Portfolio: [https://haseef-ws.netlify.app](https://haseef-ws.netlify.app)
